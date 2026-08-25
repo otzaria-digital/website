@@ -2,13 +2,13 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 
-async function render() {
+async function render(pathname = "/") {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
 
   return worker.fetch(
-    new Request("http://localhost/", {
+    new Request(`http://localhost${pathname}`, {
       headers: { accept: "text/html" },
     }),
     {
@@ -23,20 +23,40 @@ async function render() {
   );
 }
 
-test("server-renders the Otzaria Digital one-pager", async () => {
+test("server-renders the Otzaria Digital homepage", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Otzaria Digital \| Technology, Data &amp; Growth<\/title>/i);
+  assert.match(html, /<title>Technology, Data &amp; Growth \| Otzaria Digital<\/title>/i);
   assert.match(html, /Intelligence,/);
   assert.match(html, /commercialised\./);
-  assert.match(html, /SaaS &amp; software platforms/);
-  assert.match(html, /Legal notice/);
-  assert.match(html, /17412003/);
-  assert.match(html, /hello@otzaria-digital\.co\.uk/);
+  assert.match(html, /Connected capabilities/);
+  assert.match(html, /href="\/capabilities"/);
+  assert.match(html, /href="\/studio"/);
+  assert.match(html, /href="\/contact"/);
   assert.doesNotMatch(html, /Your site is taking shape|react-loading-skeleton/);
+});
+
+test("server-renders every primary page", async (t) => {
+  const routes = [
+    ["/capabilities", /Seven levers\./, /SaaS &amp; software platforms/],
+    ["/studio", /Specialists,/, /Working principles/],
+    ["/contact", /Bring us the/, /hello@otzaria-digital\.co\.uk/],
+    ["/legal", /Legal/, /17412003/],
+  ];
+
+  for (const [pathname, heading, detail] of routes) {
+    await t.test(pathname, async () => {
+      const response = await render(pathname);
+      assert.equal(response.status, 200);
+      assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
+      const html = await response.text();
+      assert.match(html, heading);
+      assert.match(html, detail);
+    });
+  }
 });
 
 test("keeps the production site and Vercel adapter configured", async () => {
@@ -50,9 +70,9 @@ test("keeps the production site and Vercel adapter configured", async () => {
     readFile(new URL("../vite.config.vercel.ts", import.meta.url), "utf8"),
   ]);
 
-  assert.match(page, /id="capabilities"/);
-  assert.match(page, /id="contact"/);
-  assert.match(page, /id="legal"/);
+  assert.match(page, /href="\/capabilities"/);
+  assert.match(page, /href="\/contact"/);
+  assert.match(page, /href="\/studio"/);
   assert.match(css, /--acid:\s*#d7ff43/);
   assert.doesNotMatch(css, /@import\s+["']tailwindcss["']/);
   assert.match(layout, /locale:\s*"en_GB"/);

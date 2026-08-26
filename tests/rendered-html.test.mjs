@@ -72,6 +72,34 @@ test("renders the complete UK legal and privacy information", async () => {
   assert.match(html, /Information Commissioner/);
 });
 
+test("uses British English conventions throughout public-facing copy", async () => {
+  const copyFiles = [
+    "../app/layout.tsx",
+    "../app/page.tsx",
+    "../app/capabilities/page.tsx",
+    "../app/studio/page.tsx",
+    "../app/contact/page.tsx",
+    "../app/legal/page.tsx",
+    "../app/_components/PageHero.tsx",
+    "../app/_components/SiteHeader.tsx",
+    "../app/_components/SiteFooter.tsx",
+  ];
+  const source = (
+    await Promise.all(copyFiles.map((path) => readFile(new URL(path, import.meta.url), "utf8")))
+  ).join("\n");
+
+  assert.match(source, /<html lang="en-GB">/);
+  assert.match(source, /locale:\s*"en_GB"/);
+  assert.match(source, /commercialised/);
+  assert.match(source, /optimisation/);
+  assert.match(source, /programmes/);
+  assert.match(source, /behaviour/);
+  assert.doesNotMatch(
+    source,
+    /\b(?:analyze|analyzed|analyzing|behavior|center|commercialized|customization|favorite|fulfill|modeling|optimization|organization|organizational|personalization|specialized|standardized|summarized|traveling|unauthorized)\b/i,
+  );
+});
+
 test("keeps the production site and Vercel adapter configured", async () => {
   const [page, css, layout, packageJson, vercelConfig, vercelViteConfig] =
     await Promise.all([

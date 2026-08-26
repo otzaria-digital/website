@@ -113,8 +113,8 @@ export default function LegalPage() {
             <div className="legal-subsection">
               <h3>Permitted use</h3>
               <p>
-                You may use this website for lawful business and informational
-                purposes. You must not misuse it, attempt unauthorised access,
+                You may use this website for lawful business purposes and to
+                obtain information. You must not misuse it, attempt unauthorised access,
                 introduce malicious code, interfere with its operation, scrape
                 it in a way that burdens our systems, or use its content to
                 infringe another person&apos;s rights or break the law.

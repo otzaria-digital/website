@@ -59,6 +59,19 @@ test("server-renders every primary page", async (t) => {
   }
 });
 
+test("renders the complete UK legal and privacy information", async () => {
+  const response = await render("/legal");
+  assert.equal(response.status, 200);
+
+  const html = await response.text();
+  assert.match(html, /50 Princes Street, Ipswich, England, IP1 1RJ/);
+  assert.match(html, /Terms of website use/);
+  assert.match(html, /UK GDPR privacy notice/);
+  assert.match(html, /International transfers/);
+  assert.match(html, /does not intentionally set analytics, advertising or personalisation/);
+  assert.match(html, /Information Commissioner/);
+});
+
 test("keeps the production site and Vercel adapter configured", async () => {
   const [page, css, layout, packageJson, vercelConfig, vercelViteConfig] =
     await Promise.all([

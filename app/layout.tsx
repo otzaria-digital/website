@@ -15,18 +15,18 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://otzaria-digital.co.uk"),
   title: {
-    default: "Otzaria Digital | Technology, Data & Growth",
+    default: "Otzaria Digital | Technology, Marketing & Growth",
     template: "%s | Otzaria Digital",
   },
   description:
-    "Technology platforms, AI research and data-led marketing built for measurable commercial growth.",
+    "Technology, branding, digital marketing and content production built for measurable commercial growth.",
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: "Otzaria Digital",
     title: "Otzaria Digital | Intelligence, commercialised.",
     description:
-      "Technology platforms, AI research and data-led marketing built for measurable commercial growth.",
+      "Technology, branding, digital marketing and content production built for measurable commercial growth.",
     url: "/",
     images: [
       {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Otzaria Digital | Intelligence, commercialised.",
     description:
-      "Technology platforms, AI research and data-led marketing built for measurable commercial growth.",
+      "Technology, branding, digital marketing and content production built for measurable commercial growth.",
     images: ["/og.png"],
   },
   icons: {

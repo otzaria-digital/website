@@ -23,7 +23,7 @@ export default function LegalPage() {
         kicker="Company information & cookies"
         title="Legal"
         emphasis="& privacy."
-        intro="The statutory information, website terms and data protection notice for OTZARIA DIGITAL LTD. Clear, practical and written for this website."
+        intro="The statutory information, website terms and privacy notice for OTZARIA DIGITAL LTD. Clear, practical and written for this website."
       />
 
       <section className="legal-section legal-page-section" id="content" aria-labelledby="legal-details-title">
@@ -150,8 +150,8 @@ export default function LegalPage() {
               <p>
                 To the fullest extent permitted by law, we exclude implied
                 warranties relating to this website and are not liable for
-                indirect or consequential loss, loss of profit, revenue, data,
-                goodwill or business opportunity arising from its use or
+                indirect or consequential loss, loss of profit, revenue,
+                business records, goodwill or business opportunity arising from its use or
                 unavailability. Nothing in these terms excludes or limits
                 liability where doing so would be unlawful, including liability
                 for death or personal injury caused by negligence, fraud or
@@ -181,15 +181,15 @@ export default function LegalPage() {
             </header>
 
             <p>
-              OTZARIA DIGITAL LTD is the data controller for personal
+              OTZARIA DIGITAL LTD is the controller responsible for personal
               information collected through this website and our direct business
-              communications. If we process personal information solely on a
+              communications under UK privacy law. If we process personal information solely on a
               client&apos;s documented instructions, that client is normally the
               controller and its own privacy notice applies.
             </p>
             <p>
-              This notice explains our processing under the UK GDPR and the Data
-              Protection Act 2018, as amended.
+              This notice explains our processing under the UK GDPR and
+              applicable UK privacy legislation, as amended.
             </p>
 
             <div className="legal-subsection">
@@ -272,10 +272,10 @@ export default function LegalPage() {
               <h3>International transfers</h3>
               <p>
                 Some service providers or business partners may process personal
-                information outside the United Kingdom. Where UK data protection
-                transfer rules apply, we use a lawful mechanism such as UK
-                adequacy regulations, the UK International Data Transfer
-                Agreement, the UK Addendum to approved standard contractual
+                information outside the United Kingdom. Where UK rules governing
+                overseas transfers apply, we use a lawful mechanism such as UK
+                adequacy regulations, the United Kingdom&apos;s approved international
+                transfer agreement, the UK Addendum to approved standard contractual
                 clauses, or another permitted safeguard or exception. You may
                 contact us for further information about the relevant safeguard.
               </p>
@@ -365,8 +365,8 @@ export default function LegalPage() {
             </header>
 
             <p>
-              For legal notices, privacy questions or to exercise a data
-              protection right, email{" "}
+              For legal notices, privacy questions or to exercise a privacy
+              right, email{" "}
               <a href="mailto:hello@otzaria-digital.co.uk">hello@otzaria-digital.co.uk</a>
               {" "}or write to OTZARIA DIGITAL LTD at 50 Princes Street,
               Ipswich, England, IP1 1RJ.
@@ -378,8 +378,8 @@ export default function LegalPage() {
               address the issue first.
             </p>
             <p className="legal-external-links">
-              <a href="https://ico.org.uk/make-a-complaint/data-protection-complaints/" rel="noreferrer" target="_blank">
-                Make a data protection complaint to the ICO ↗
+              <a href="https://ico.org.uk/make-a-complaint/" rel="noreferrer" target="_blank">
+                Make a privacy complaint to the ICO ↗
               </a>
               <a href={companyHouseUrl} rel="noreferrer" target="_blank">
                 Check our Companies House record ↗
@@ -388,8 +388,7 @@ export default function LegalPage() {
             <p>
               We may update this page to reflect changes in our services,
               technology or legal obligations. Material changes will be
-              highlighted where appropriate, and the date at the top of this
-              notice will be revised.
+              highlighted here where appropriate.
             </p>
           </article>
         </div>

@@ -622,7 +622,8 @@ section { scroll-margin-top: 88px; }
 .contact-scope > div { border-top: 1px solid rgba(7,20,23,.22); display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 55px; }
 .contact-scope article { border-right: 1px solid rgba(7,20,23,.22); min-height: 300px; padding: 34px 38px 40px 0; }
 .contact-scope article + article { padding-left: 38px; }
-.contact-scope article:last-child { border-right: 0; }
+.contact-scope article:nth-child(3n) { border-right: 0; }
+.contact-scope article:nth-child(n+4) { border-top: 1px solid rgba(7,20,23,.22); }
 .contact-scope span { color: #64706d; font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
 .contact-scope h3 { font-size: clamp(26px, 2.8vw, 42px); font-weight: 500; letter-spacing: -.04em; line-height: 1.05; margin: 105px 0 0; }
 

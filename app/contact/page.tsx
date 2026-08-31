@@ -6,7 +6,7 @@ import SiteHeader from "../_components/SiteHeader";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a conversation with Otzaria Digital about a technology, growth or commercial opportunity.",
+    "Start a conversation with Otzaria Digital about branding, websites, social media, advertising, content production or technology.",
 };
 
 export default function ContactPage() {
@@ -19,7 +19,7 @@ export default function ContactPage() {
         kicker="Contact"
         title="Bring us the"
         emphasis="opportunity."
-        intro="Whether it begins with a product, an audience, an acquisition challenge or a commercial relationship, we will help identify the strongest route forward."
+        intro="Whether you need a stronger brand, a new website, an engaged community, better campaigns or standout content, we will help identify the strongest route forward."
       />
 
       <section className="contact-page-section" id="content">
@@ -52,15 +52,27 @@ export default function ContactPage() {
         <div>
           <article>
             <span>Build</span>
-            <h3>A platform, product or AI capability</h3>
+            <h3>A WordPress or Shopify website built around your customers</h3>
           </article>
           <article>
-            <span>Grow</span>
-            <h3>An audience, acquisition engine or campaign</h3>
+            <span>Brand</span>
+            <h3>An identity and online reputation people remember</h3>
           </article>
           <article>
-            <span>Partner</span>
-            <h3>A commercial introduction or shared-value model</h3>
+            <span>Engage</span>
+            <h3>A social community and meaningful influencer partnerships</h3>
+          </article>
+          <article>
+            <span>Advertise</span>
+            <h3>Meta and Google campaigns built for commercial return</h3>
+          </article>
+          <article>
+            <span>Produce</span>
+            <h3>Photo and video for e-commerce, portraits or advertising</h3>
+          </article>
+          <article>
+            <span>Invent</span>
+            <h3>A platform, software product or applied AI capability</h3>
           </article>
         </div>
       </section>

@@ -6,17 +6,20 @@ import SiteHeader from "../_components/SiteHeader";
 export const metadata: Metadata = {
   title: "Capabilities",
   description:
-    "Explore Otzaria Digital's technology, AI, marketing and commercial capabilities.",
+    "Explore Otzaria Digital's branding, websites, social media, paid advertising, content production, technology and commercial capabilities.",
 };
 
 const capabilities = [
   ["01", "technology", "SaaS & software platforms", "Design, development and licensing of robust digital products built to create lasting commercial value."],
   ["02", "ai", "Artificial intelligence", "Research and development of applied AI technologies that make complex work faster, sharper and more useful."],
-  ["03", "growth", "Digital marketing", "Design, management and optimisation of acquisition, advertising and social campaigns — for our ventures and our clients."],
-  ["04", "development", "Web & software development", "Purposeful digital experiences and engineered systems that balance brand, usability and technical performance."],
-  ["05", "commercial", "Commercial partnerships", "Business introductions, referrals, affiliate programmes and revenue-sharing partnerships across sectors."],
-  ["06", "promotion", "Sales promotion", "Focused promotional activity designed to strengthen the market reach of our own products and platforms."],
-  ["07", "holdings", "Strategic holdings", "Participation in companies where technology, data and aligned expertise can unlock shared value."],
+  ["03", "websites", "Bespoke websites & e-commerce", "Custom WordPress and Shopify sites shaped around your brand and customers, with clear journeys, polished design and dependable performance."],
+  ["04", "branding", "Branding & e-reputation", "Positioning, visual identity and online reputation support backed by eight years of international brand experience."],
+  ["05", "social", "Social & community management", "Editorial planning, publishing, moderation and day-to-day community care, alongside influencer sourcing, outreach and partnership negotiation."],
+  ["06", "paid-media", "Meta & Google advertising", "Creation, launch and continuous optimisation of paid campaigns across Meta and Google, with creative built to earn attention and drive action."],
+  ["07", "production", "Photo & video production", "End-to-end creative production for e-commerce, brand portraits and advertising films — from concept and art direction to shooting and final edit."],
+  ["08", "commercial", "Commercial partnerships", "Business introductions, referrals, affiliate programmes and revenue-sharing partnerships across sectors."],
+  ["09", "promotion", "Sales promotion", "Focused promotional activity designed to strengthen the market reach of our own products and platforms."],
+  ["10", "holdings", "Strategic holdings", "Participation in companies where technology, marketing and aligned expertise can unlock shared value."],
 ];
 
 export default function CapabilitiesPage() {
@@ -27,9 +30,9 @@ export default function CapabilitiesPage() {
       <PageHero
         index="01 / 05"
         kicker="Capabilities"
-        title="Seven levers."
-        emphasis="One commercial system."
-        intro="We connect product, intelligence, audience and opportunity — giving ambitious businesses one clear route from potential to performance."
+        title="Ten capabilities."
+        emphasis="One growth partner."
+        intro="From brand and content to campaigns, websites and technology, we bring every specialist around one commercial objective."
       />
 
       <section className="capabilities-section capabilities-page-section" id="content">
@@ -75,7 +78,7 @@ export default function CapabilitiesPage() {
             <article>
               <span className="approach-number">03 / Compound</span>
               <h3>Learn, optimise, scale</h3>
-              <p>We connect live data to decisive action, creating a repeatable engine for stronger, more durable growth.</p>
+              <p>We turn live feedback into decisive action, creating a repeatable engine for stronger, more durable growth.</p>
             </article>
           </div>
         </div>

@@ -29,10 +29,13 @@ test("server-renders the Otzaria Digital homepage", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Technology, Data &amp; Growth \| Otzaria Digital<\/title>/i);
+  assert.match(html, /<title>Technology, Marketing &amp; Growth \| Otzaria Digital<\/title>/i);
   assert.match(html, /Intelligence,/);
   assert.match(html, /commercialised\./);
-  assert.match(html, /Connected capabilities/);
+  assert.match(html, /A full-service growth studio/);
+  assert.match(html, /WordPress &amp; Shopify/);
+  assert.match(html, /Meta &amp; Google Ads/);
+  assert.match(html, /Photo &amp; video production/);
   assert.match(html, /href="\/capabilities"/);
   assert.match(html, /href="\/studio"/);
   assert.match(html, /href="\/contact"/);
@@ -42,7 +45,7 @@ test("server-renders the Otzaria Digital homepage", async () => {
 
 test("server-renders every primary page", async (t) => {
   const routes = [
-    ["/capabilities", /Seven levers\./, /SaaS &amp; software platforms/],
+    ["/capabilities", /Ten capabilities\./, /Social &amp; community management/],
     ["/studio", /Specialists,/, /Working principles/],
     ["/contact", /Bring us the/, /hello@otzaria-digital\.co\.uk/],
     ["/legal", /Legal/, /17412003/],
@@ -71,7 +74,21 @@ test("renders the complete UK legal and privacy information", async () => {
   assert.match(html, /International transfers/);
   assert.match(html, /does not intentionally set analytics, advertising or personalisation/);
   assert.match(html, /Information Commissioner/);
+  assert.match(html, /UK GDPR/);
   assert.doesNotMatch(html, /Last updated/);
+});
+
+test("presents the complete marketing services requested", async () => {
+  const response = await render("/capabilities");
+  assert.equal(response.status, 200);
+
+  const html = await response.text();
+  assert.match(html, /Custom WordPress and Shopify sites/);
+  assert.match(html, /eight years of international brand experience/);
+  assert.match(html, /Social &amp; community management/);
+  assert.match(html, /influencer sourcing, outreach and partnership negotiation/);
+  assert.match(html, /Meta &amp; Google advertising/);
+  assert.match(html, /e-commerce, brand portraits and advertising films/);
 });
 
 test("uses British English conventions throughout public-facing copy", async () => {
@@ -96,6 +113,7 @@ test("uses British English conventions throughout public-facing copy", async () 
   assert.match(source, /optimisation/);
   assert.match(source, /programmes/);
   assert.match(source, /behaviour/);
+  assert.doesNotMatch(source, /\bdata\b/i);
   assert.doesNotMatch(
     source,
     /\b(?:analyze|analyzed|analyzing|behavior|center|commercialized|customization|favorite|fulfill|modeling|optimization|organization|organizational|personalization|specialized|standardized|summarized|traveling|unauthorized)\b/i,

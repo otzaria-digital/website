@@ -3,9 +3,9 @@ import SiteFooter from "./_components/SiteFooter";
 import SiteHeader from "./_components/SiteHeader";
 
 export const metadata: Metadata = {
-  title: "Technology, Data & Growth",
+  title: "Technology, Marketing & Growth",
   description:
-    "Otzaria Digital builds technology platforms, AI capabilities and data-led growth systems.",
+    "Otzaria Digital combines technology, branding, social media, paid campaigns and content production to build commercial growth.",
 };
 
 export default function Home() {
@@ -23,14 +23,14 @@ export default function Home() {
         </div>
 
         <div className="hero-copy" id="content">
-          <p className="eyebrow"><span /> Technology · Data · Growth</p>
+          <p className="eyebrow"><span /> Technology · Marketing · Growth</p>
           <h1 id="hero-title">
             Intelligence,<br />
             <em>commercialised.</em>
           </h1>
           <p className="hero-intro">
-            We build technology platforms, AI capabilities and data-led
-            marketing systems that turn ambitious ideas into measurable growth.
+            We unite technology, branding, social media, paid campaigns and
+            content production to turn ambitious ideas into measurable growth.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="/capabilities">
@@ -49,38 +49,52 @@ export default function Home() {
       </section>
 
       <div className="signal-strip" aria-label="Key disciplines">
-        <span>Software Platforms</span><i>✦</i>
-        <span>Artificial Intelligence</span><i>✦</i>
-        <span>Digital Marketing</span><i>✦</i>
-        <span>Commercial Partnerships</span><i>✦</i>
+        <span>Brand Strategy</span><i>✦</i>
+        <span>WordPress &amp; Shopify</span><i>✦</i>
+        <span>Social Media</span><i>✦</i>
+        <span>Meta &amp; Google Ads</span><i>✦</i>
+        <span>Photo &amp; Video</span><i>✦</i>
+        <span>Technology &amp; AI</span><i>✦</i>
       </div>
 
       <section className="home-capabilities" aria-labelledby="home-capabilities-title">
         <div className="home-section-intro">
-          <p className="section-kicker">Connected capabilities</p>
-          <h2 id="home-capabilities-title">From invention<br />to <em>market impact.</em></h2>
+          <p className="section-kicker">A full-service growth studio</p>
+          <h2 id="home-capabilities-title">From first impression<br />to <em>lasting demand.</em></h2>
           <p>
-            Product, intelligence, audience and commercial opportunity —
-            designed as one connected growth system.
+            Strategy, creative, platforms and promotion work better together.
+            We shape the brand, build the experience and take it to market.
           </p>
         </div>
         <div className="home-capability-grid">
-          <a href="/capabilities#technology">
+          <a href="/capabilities#branding">
             <span>01</span>
-            <h3>Technology &amp; AI</h3>
-            <p>Platforms, software and applied artificial intelligence.</p>
+            <h3>Branding &amp; e-reputation</h3>
+            <p>Distinctive identity systems and reputation support, informed by eight years of international experience.</p>
             <i aria-hidden="true">↗</i>
           </a>
-          <a href="/capabilities#growth">
+          <a href="/capabilities#websites">
             <span>02</span>
-            <h3>Growth &amp; media</h3>
-            <p>Acquisition, advertising and social campaign systems.</p>
+            <h3>Websites &amp; e-commerce</h3>
+            <p>Bespoke WordPress and Shopify sites designed around your brand, customers and commercial objectives.</p>
             <i aria-hidden="true">↗</i>
           </a>
-          <a href="/capabilities#commercial">
+          <a href="/capabilities#social">
             <span>03</span>
-            <h3>Commercial leverage</h3>
-            <p>Partnerships, promotion and strategic participation.</p>
+            <h3>Social &amp; influence</h3>
+            <p>Community management, editorial planning and influencer partnerships handled from outreach to negotiation.</p>
+            <i aria-hidden="true">↗</i>
+          </a>
+          <a href="/capabilities#paid-media">
+            <span>04</span>
+            <h3>Meta &amp; Google Ads</h3>
+            <p>Campaign strategy, creative, launch and continuous optimisation focused on meaningful return.</p>
+            <i aria-hidden="true">↗</i>
+          </a>
+          <a href="/capabilities#production">
+            <span>05</span>
+            <h3>Photo &amp; video production</h3>
+            <p>E-commerce imagery, portraits and advertising films managed from concept through final edit.</p>
             <i aria-hidden="true">↗</i>
           </a>
         </div>
@@ -125,9 +139,9 @@ export default function Home() {
           <p className="section-kicker">One connected studio</p>
           <h2 id="home-studio-title">Specialists,<br /><em>working as one.</em></h2>
           <p>
-            Product thinkers, software engineers, AI researchers, growth
-            strategists and commercial operators gathered around the same
-            opportunity.
+            Brand strategists, designers, developers, social specialists,
+            media buyers and creative producers gathered around the same
+            commercial opportunity.
           </p>
           <a className="button button-dark" href="/studio">
             Meet the studio <span aria-hidden="true">↗</span>

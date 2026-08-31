@@ -6,7 +6,7 @@ import SiteHeader from "../_components/SiteHeader";
 export const metadata: Metadata = {
   title: "Studio",
   description:
-    "Meet the connected, multidisciplinary studio behind Otzaria Digital's technology and growth work.",
+    "Meet the connected studio behind Otzaria Digital's branding, websites, social media, campaigns, production and technology work.",
 };
 
 export default function StudioPage() {
@@ -19,7 +19,7 @@ export default function StudioPage() {
         kicker="The studio"
         title="Specialists,"
         emphasis="working as one."
-        intro="Product thinkers, engineers, AI researchers, growth strategists and commercial operators gathered around the same opportunity."
+        intro="Brand strategists, designers, developers, social specialists, media buyers, producers and commercial operators gathered around the same opportunity."
       />
 
       <section className="people-section people-page-section" id="content">
@@ -59,11 +59,12 @@ export default function StudioPage() {
                 commercial brief and no loss of context between disciplines.
               </p>
               <ul aria-label="Studio disciplines">
-                <li>Product &amp; strategy</li>
-                <li>Engineering</li>
-                <li>AI &amp; data</li>
-                <li>Growth &amp; media</li>
-                <li>Commercial partnerships</li>
+                <li>Brand &amp; reputation</li>
+                <li>Web &amp; e-commerce</li>
+                <li>Social &amp; influence</li>
+                <li>Paid media</li>
+                <li>Photo &amp; video</li>
+                <li>Technology &amp; AI</li>
               </ul>
             </article>
 

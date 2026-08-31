@@ -70,6 +70,7 @@ test("renders the complete UK legal and privacy information", async () => {
   assert.match(html, /International transfers/);
   assert.match(html, /does not intentionally set analytics, advertising or personalisation/);
   assert.match(html, /Information Commissioner/);
+  assert.doesNotMatch(html, /Last updated/);
 });
 
 test("uses British English conventions throughout public-facing copy", async () => {

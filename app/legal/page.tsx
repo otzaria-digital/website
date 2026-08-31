@@ -89,7 +89,6 @@ export default function LegalPage() {
             <a href="#cookies"><span>03</span> Cookies</a>
             <a href="#contact-legal"><span>04</span> Contact &amp; complaints</a>
           </nav>
-          <p className="legal-updated">Last updated<br /><strong>26 August 2026</strong></p>
         </aside>
 
         <div className="legal-policy-copy">

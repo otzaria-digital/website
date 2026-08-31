@@ -7,6 +7,7 @@ const navigation = [
   { href: "/capabilities", label: "Capabilities" },
   { href: "/studio", label: "Studio" },
   { href: "/contact", label: "Contact" },
+  { href: "/legal", label: "Legal" },
 ];
 
 export default function SiteHeader() {

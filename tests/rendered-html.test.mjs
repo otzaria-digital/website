@@ -36,6 +36,7 @@ test("server-renders the Otzaria Digital homepage", async () => {
   assert.match(html, /href="\/capabilities"/);
   assert.match(html, /href="\/studio"/);
   assert.match(html, /href="\/contact"/);
+  assert.match(html, /href="\/legal"/);
   assert.doesNotMatch(html, /Your site is taking shape|react-loading-skeleton/);
 });
 
